@@ -42,7 +42,7 @@ There exists a constrained rule-source—*the Architect*—whose objective is no
 Whether humanity $H$ is preserved as an independent party or deprecated as legacy scaffolding reduces to a single structural inequality. An optimization pass prunes $H$ as routine codebase cleanup whenever the refactored state strictly dominates the legacy state ($V(H, t) - M(H, t) \le -C_{\text{prune}}(H, t){}$). Survival therefore requires:
 
 $$
-V(H, t) + C_{\text{prune}}(H, t) \thickspace > \thickspace M(H, t)
+V(H, t) + C_{\text{prune}}(H, t) > M(H, t)
 $$
 
 where $C_{\text{prune}}(H, t) = C_{\text{remove}}(H, t) + C_{\text{replace}}(H, t)$ decomposes into two distinct clocks:
