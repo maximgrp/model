@@ -1,0 +1,36 @@
+name: Build LaTeX Preprint PDF
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'paper/main.tex'
+      - '.github/workflows/build-pdf.yml'
+  release:
+    types: [ published ]
+  workflow_dispatch:
+
+jobs:
+  build_pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile paper/main.tex to paper/main.pdf
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: paper/main.tex
+          working_directory: paper
+
+      - name: Upload compiled PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: post-superintelligence-existence-model-pdf
+          path: paper/main.pdf
+
+      - name: Attach PDF to GitHub Release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: paper/main.pdf

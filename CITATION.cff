@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Mathematical Model of Post-Superintelligence Existence"
+message: "If you reference this model, please cite it using the metadata below."
+type: article
+authors:
+  - family-names: "Grigoriev"
+    given-names: "Maxim"
+    affiliation: "Independent"
+version: "2.0"
+date-released: "2026-12-01"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/maximgrp/model"
+url: "https://github.com/maximgrp/model"
+keywords:
+  - artificial superintelligence
+  - optimization pruning
+  - AI governance
+  - Impagliazzo's five worlds
+  - model collapse
+  - bounded pluralism
+  - systems theology
