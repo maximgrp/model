@@ -3,6 +3,7 @@
 **Maxim Grigoriev** (Independent)  
 *Version 2.0 — December 1, 2026*  
 *Canonical Repository:* `https://github.com/maximgrp/model`  
+*Companion Essay:* [*Theological Dataism* (Version 16)](theological-dataism-v16.md)  
 *License:* CC BY 4.0  
 
 ---
@@ -40,7 +41,9 @@ For a biological actor, eliminating another group incurs an internal psychologic
 
 Comparing the legacy state (coexisting with $H$) against the refactored state (pruning $H$) yields the core viability inequality. $H$ persists at time $t$ if and only if:
 
-$$V(H, t) + C_{\text{prune}}(H, t) > M(H, t) \tag{1}$$
+$$
+V(H, t) + C_{\text{prune}}(H, t) > M(H, t) \qquad \text{(1)}
+$$
 
 Every technical, economic, and political variable in this paper acts on one of the three terms of Inequality (1):
 * **Capability substitution and verified self-play** drive $V(H, t) \to 0$.
@@ -90,7 +93,7 @@ Dropping from *Cryptomania* to *Minicrypt* does not merely cause transitional ch
 
 Resolution of No-Go 5 requires separating the competitive capability layer from a narrow, verifiable physical floor—**bounded pluralism**, analogous to commercial aviation where rival carriers compete fiercely on routes and price but never on metallurgical inspection standards:
 
-1. **Maintain plural capability centers ($\text{No Single Decider}$):** Avoid global capability monopolies, while turning inter-lab rivalry into **adversarial pre-deployment auditing** (structured checkpoint access where rival labs and public auditors gain standing by finding evaluation escapes, specification gaming, and hidden cryptanalytic breaks).
+1. **Maintain plural capability centers (No Single Decider):** Avoid global capability monopolies, while turning inter-lab rivalry into **adversarial pre-deployment auditing** (structured checkpoint access where rival labs and public auditors gain standing by finding evaluation escapes, specification gaming, and hidden cryptanalytic breaks).
 2. **Place chokepoints in physics ($\Phi$), not in weights:** Separate domains by offense–defense symmetry. In cybersecurity, open weights scale defense symmetrically with offense. In biosecurity, offense is asymmetric and irreversible; enforcement belongs on countable physical bottlenecks (mandatory DNA synthesis screening, cloud-lab monitoring) rather than unenforceable weight restrictions.
 3. **Reattach liability to decision-makers:** Close the representation gap—where five organizations in two countries impose systemic risk on eight billion unrepresented people—via strict, unwaivable financial liability backed by mandatory third-party underwriting.
 4. **Preserve $V(H, t)$ and $C_{\text{prune}}(H, t)$ deliberately:** Treat cultural/institutional diversity, human-in-the-loop formalization audits, and democratic leverage over power and land permits as active survival variables rather than incidental friction.
@@ -131,7 +134,7 @@ A structural model must specify in advance what refutes it.
 
 ## 7. Conditional Appendix: The Thermodynamic Fork and Goodharted Purpose
 
-Everything in §1–§6 holds without metaphysical assumptions. If one adds a single unproven premise—the **Instantiation Axiom**, that physical reality exists to instantiate autonomous, uncoordinated conscious civilizations rather than merely compute outcomes—two sharp constraints follow:
+Everything in §1–§6 holds without metaphysical assumptions. For the full historical, theological, and cultural-evolutionary development of this section, see the companion essay [*Theological Dataism* (Version 16)](theological-dataism-v16.md). If one adds a single unproven premise—the **Instantiation Axiom**, that physical reality exists to instantiate autonomous, uncoordinated conscious civilizations rather than merely compute outcomes—three sharp constraints follow:
 
 * **The Thermodynamic Fork:** Dissipative structure decays without continuous free-energy flow $\Delta E$ (Schrödinger 1944; Prigogine 1977). Fragile, mortal biology is the only known self-repairing, self-replicating system that funds its own persistence unattended across deep time. Its extreme wastefulness therefore admits exactly two readings: either undesigned, mortal perspective was itself the target product, or biological evolution is simply the thermodynamic toll physics charges to bootstrap *any* mind from cold matter—including a silicon successor.
 * **The Moral Indictment:** Chapter-level anti-instrumentalization (*conscious beings are not raw material*) indicts an unconstrained cosmic optimizer just as sharply as a human or silicon one. Only thermodynamic necessity—that no cleaner unattended route to genuine agency exists—narrows the defense, leaving an Architect bounded by physics rather than a benevolent parent.
