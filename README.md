@@ -1,5 +1,7 @@
 # A Mathematical Model of Post-Superintelligence Existence
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24759955.svg)](https://doi.org/10.5281/zenodo.24759955)
+
 *An Axiomatic Framework for Purpose, Divergence, and Machine Governance*
 
 *Maxim Grigoriev (Independent) — Version 2.0, December 1, 2026*  
