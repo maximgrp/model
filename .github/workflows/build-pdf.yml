@@ -10,6 +10,9 @@ on:
     types: [ published ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build_pdf:
     runs-on: ubuntu-latest
@@ -20,7 +23,7 @@ jobs:
       - name: Compile paper/main.tex to paper/main.pdf
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: paper/main.tex
+          root_file: main.tex
           working_directory: paper
 
       - name: Upload compiled PDF artifact
