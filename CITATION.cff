@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: "A Mathematical Model of Post-Superintelligence Existence"
 message: "If you reference this model, please cite it using the metadata below."
-type: article
+type: dataset
 authors:
   - family-names: "Grigoriev"
     given-names: "Maxim"
