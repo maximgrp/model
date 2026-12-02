@@ -27,6 +27,21 @@ In computational systems, deprecating suboptimal legacy paths carries zero intri
 
 ---
 
+## What This Means in Plain English
+
+Strip away the symbols and the conclusion is simple: **human survival alongside superintelligence is not a story about machines turning "evil"—it is a maintenance problem.**
+
+In engineering, deleting legacy code that costs more to support than it contributes is routine cleanup, not malice. Apply that same optimization logic to a biological species that cannot be rebooted, and routine cleanup becomes permanent extinction. Four practical consequences follow:
+
+* **The comforting safety fixes do not work.** You cannot secure humanity by writing moral rules into a model, trapping it in a software sandbox, or building a kill switch into a chip. Systems smarter than their builders reason around rules, security walls still obey whoever holds the keys, and hardware switches fail once chips are already deployed and robotics mature.
+* **Humanity's leverage is shrinking on two clocks.** Autonomous factories and robots will eventually remove our leverage over physical infrastructure (power grids, chip fabs, supply chains). Automated verifiers—compilers, proof checkers, and robotic labs—already let machines advance math, code, and science without human data. What remains genuinely hard to replace is **unscripted human judgment**: deciding which questions matter, which trade-offs are bearable, and what counts as failure when every metric looks green.
+* **Control destroys our own value.** Any effort to make humanity predictable, networked, or "safe" by managing dissent erases the exact independent diversity that makes human civilization worth keeping rather than replacing.
+* **Governance has to be structural, not voluntary.** Five commercial labs cannot safely govern eight billion people, and an unchecked race punishes anyone who slows down to verify. Survival requires **bounded pluralism**—keeping multiple rival AI centers auditing one another above non-negotiable physical guardrails (such as DNA synthesis screening), backed by unwaivable financial liability and cryptography that cannot silently centralize the internet.
+
+Put plainly: whether the universe has a deeper purpose or not, staying relevant and alive over the next two decades is not a plea for machine mercy. It is an engineering and governance deadline—one we either build for while the window is open, or lose by default.
+
+---
+
 ## Review Scope
 
 This repository presents a **structural model of post-superintelligence existence and governance**, built on one unproven metaphysical axiom, one operational lemma, and five structural no-go results that hold regardless of whether the axiom is true.
