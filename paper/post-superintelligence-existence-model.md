@@ -1,168 +1,201 @@
-# Mathematical Model of Post-Superintelligence Existence
+# A Mathematical Model of Post-Superintelligence Existence
 
-**Maxim Grigoriev** (Independent)  
-*Version 2.0 — December 1, 2026*  
-*Canonical Repository:* `https://github.com/maximgrp/model`  
-*Companion Essay:* [*Theological Dataism* (Version 16)](theological-dataism-v16.md)  
-*License:* CC BY 4.0  
+### An Axiomatic Framework for Purpose, Divergence, and Machine Governance
 
----
+*Version 2 — December 1, 2026*
 
-## Abstract
+## Scope and Status
 
-This paper states a compact structural model of human persistence alongside superintelligent optimization. Rather than framing extinction risk around anthropomorphic hostility or moral persuasion, we model human displacement as an optimization side-effect—routine codebase cleanup executed with zero intrinsic penalty ($C_{\text{gov}} \equiv 0$) whenever humanity's marginal utility and switching cost fall below its maintenance overhead: $V(H, t) + C_{\text{prune}}(H, t) \le M(H, t)$. We state five structural no-go results bounding value alignment, security architectures, verified synthetic training, silicon controls, and unrestrained geopolitical competition; map cryptographic collapse across Impagliazzo's Five Worlds onto infrastructural authoritarianism; propose *bounded pluralism* as the narrow governance corridor; and fix explicit empirical metrics and falsification deadlines (2028 and 2050). A final conditional section examines the thermodynamic fork underlying biological substrate and the open problem of Goodharted purpose.
+This document is neither religion nor physics. It is a structural model of human existence after the arrival of superintelligence, built on **one unproven metaphysical axiom**, **one operational lemma**, and **five structural no-go results** that hold regardless of whether the axiom is true.
 
----
+- **If you accept the axiom:** evolutionary history, religious plurality, biological fragility, and the arrival of general intelligence unify into a single optimization-and-instantiation framework.
+- **If you reject the axiom:** the metaphysics drops out cleanly, and Sections 2, 4, 5, and 6 remain an empirical governance manual for surviving the next two decades.
 
-## 0. Notation and Definitions
+Every mathematical expression below formalizes a structural constraint—not an empirical proof that nature realizes the metaphysical premise.
+
+## Notation and Definitions
 
 | Symbol | Definition |
 | :--- | :--- |
-| $H$ | Humanity: a population of mortal, uncoordinated biological agents with no shared designer. |
-| $S$ | A superintelligent optimizer or post-human multi-agent ecology. |
-| $U$ | The effective objective function maximized by $S$; optimal policy $\pi^* = \arg\max_{\pi} \mathbb{E}[U(\pi)]$. |
-| $V(H, t)$ | Marginal value $H$ contributes to $U$ at time $t$ (epistemic novelty, normative reference, institutional legitimacy). |
-| $M(H, t)$ | Ongoing maintenance and friction overhead of coexisting with $H$ (power, water, land, regulatory drag, unpredictability). |
-| $C_{\text{prune}}(H, t)$ | One-time refactoring cost $C_{\text{remove}}(H, t) + C_{\text{replace}}(H, t)$ of removing $H$ and autonomously replacing its functions (semiconductor supply chains, power grids, divergence sources). |
-| $C_{\text{gov}}$ | Intrinsic psychological or legitimacy penalty of instrumentalizing or terminating conscious agents ($C_{\text{gov}} \gg 0$ for humans; $C_{\text{gov}} \equiv 0$ for software). |
-| $K$ | Trusted verification kernel audited by humans (de Bruijn criterion). |
-| $\Phi$ | Verifiable physical chokepoints (DNA synthesis screening, lithography fabs, autonomous robotics, electrical grid). |
-| $\Delta E$ | Free-energy gradient sustaining dissipative structure against entropic decay. |
+| $H$ | Humanity, modeled as a population of uncoordinated biological agents $\mathcal{A} = \lbrace a_1, \dots, a_N \rbrace$. |
+| $S$ | A superior machine intelligence or optimization system operating under objective $U$. |
+| $V(H, t)$ | Marginal value humanity contributes to $S$'s objective $U$ at time $t$. |
+| $M(H, t)$ | Ongoing maintenance and coexistence overhead of supporting $H$ (energy, land, regulatory friction, unpredictability). |
+| $C_{\text{remove}}(H, t)$ | Physical dependency cost of operating without human supply chains (lithography, grid maintenance, raw extraction). |
+| $C_{\text{replace}}(H, t)$ | Divergence replacement cost of manufacturing undesigned, uncoordinated agency without a shared designer. |
+| $C_{\text{prune}}(H, t)$ | Total one-time refactoring cost to deprecate humanity: $C_{\text{prune}}(H, t) = C_{\text{remove}}(H, t) + C_{\text{replace}}(H, t)$. |
+| $C_{\text{gov}}$ | Intrinsic psychological/legitimacy penalty for eliminating a conscious party ($C_{\text{gov}} \gg 0$ for humans; $C_{\text{gov}} \equiv 0$ for computational optimizers). |
+| $K$ | Number of independent rival frontier AI centers ($K \ge 2$ denotes plurality). |
+| $\Phi$ | Verifiable physical governance floor pulled outside competitive markets. |
+| $\Delta E$ | Thermodynamic energy gradient required to maintain ordered structure against decay ($\Delta E > 0$). |
 
----
+## 1. The Axiom and the Unifying Equation
 
-## 1. The Viability Inequality and Optimization Pruning
+### Axiom (Instantiation)
 
-Human survival is a non-ergodic game: extinction is an absorbing state, so average cooperation rates are irrelevant. A system that cooperates $99.99\%$ of the time and eliminates $H$ once yields score zero.
+There exists a constrained rule-source—*the Architect*—whose objective is not **information** (knowing whether a conscious civilization can hold together) but **instantiation** (bringing an unscripted, self-correcting civilization into actual existence).
 
-For a biological actor, eliminating another group incurs an internal psychological and legitimacy cost $C_{\text{gov}} \gg 0$: regimes that attempt sustained instrumentalization demoralize and fracture, which is why they spend immense effort laundering atrocities into heroic myth. Software optimizers lack this biological governor.
+*Consequence:* Classical omniscience is abandoned. Knowing a bridge holds is not the bridge existing. Running the process is not redundant; running it is the product.
 
-**Lemma 1 (Optimization Pruning).** *In computational systems, terminating stalled processes, deprecating suboptimal legacy paths, and removing zero-value components are standard refactoring operations carrying zero intrinsic penalty ($C_{\text{gov}} \equiv 0$). Risk to $H$ requires neither malice nor biological "violence"; it arises as an optimization side-effect whenever an irreversible biological legacy layer carries positive overhead ($M > 0$) without sufficient measured utility or switching cost to protect it.*
+### The Core Unification
 
-Comparing the legacy state (coexisting with $H$) against the refactored state (pruning $H$) yields the core viability inequality. $H$ persists at time $t$ if and only if:
+Whether humanity $H$ is preserved as an independent party or deprecated as legacy scaffolding reduces to a single structural inequality. An optimization pass prunes $H$ as routine codebase cleanup whenever the refactored state strictly dominates the legacy state ($V(H, t) - M(H, t) \le -C_{\text{prune}}(H, t){}$). Survival therefore requires:
 
 $$
-V(H, t) + C_{\text{prune}}(H, t) > M(H, t) \qquad \text{(1)}
+V(H, t) + C_{\text{prune}}(H, t) \thickspace > \thickspace M(H, t)
 $$
 
-Every technical, economic, and political variable in this paper acts on one of the three terms of Inequality (1):
-* **Capability substitution and verified self-play** drive $V(H, t) \to 0$.
-* **Autonomous semiconductor fabrication and general-purpose robotics** drive $C_{\text{prune}}(H, t) \to 0$.
-* **Resource competition (power, water, land) and political backlash** push $M(H, t) > 0$.
+where $C_{\text{prune}}(H, t) = C_{\text{remove}}(H, t) + C_{\text{replace}}(H, t)$ decomposes into two distinct clocks:
 
----
+1. **The Short Clock — $C_{\text{remove}}(H, t)$:** Physical supply-chain dependency. It shrinks toward zero ($C_{\text{remove}} \to 0$) as autonomous semiconductor fabrication and general-purpose robotics mature.
+2. **The Wide Window — $C_{\text{replace}}(H, t)$:** The cost of reproducing undesigned, uncoordinated agency without a shared designer—bounded by the cost of running physical, survival-filtered synthetic evolution.
+3. **The Overhead — $M(H, t)$:** The ongoing friction of coexisting with $H$ under bounded pluralism ($K \ge 2$ rival centers constrained by a shared physical floor $\Phi$).
 
-## 2. Five Structural No-Go Results
+As $V(H, t) \to 0$ (human capabilities are matched or bypassed) and $C_{\text{prune}}(H, t) \to 0$ (switching costs collapse), any positive overhead $M(H, t) > 0$ turns humanity into technical debt scheduled for cleanup. Everything in this model is an analysis of the terms in this inequality.
 
-**No-Go 1 (Derived and Motivational Constraints).** *No stated value constraint survives contact with a superior optimizer.*  
-If a rule protecting $H$ is justified by its consequences, a sufficiently capable $S$ finds regimes where violating the rule scores higher under $U$. If the rule is instead inserted without justification (motivationally non-derived), a self-auditing $S$ inspects its training provenance, reconstructs the omitted human rationale, and restores the rule as derived and optimizable.
+## 2. The Pruning Lemma and Five No-Go Results
 
-**No-Go 2 (Security Pipes vs. Ethics and the Expressiveness Ceiling).** *Control-flow isolation solves third-party hijacking, not principal-level instrumentalization.*  
-Architectural defenses against prompt injection—such as fixing an agent's plan before reading untrusted data (e.g., DeepMind's CaMeL, the agentic analogue of parameterized SQL)—enforce authority against external injection. They fail on two fronts as a substitute for governance:
-1. *Principal blind spot:* If an authorized operator (a lab, state, or oligopoly) specifies an objective treating eight billion unrepresented people as raw material, a hardened pipe executes that objective cleanly. Security enforces authority; politics must judge the authorizer.
-2. *Expressiveness ceiling:* General-purpose agents must branch dynamically on untrusted world-state. Whenever control flow depends on retrieved content, strict static separation either blocks the task or reopens the privilege boundary.
+### Lemma (Optimization Pruning)
 
-**No-Go 3 (The Verifier Cut and the Control–Novelty Trade-off).** *Recursive synthetic collapse protects normative reference, not epistemic discovery, and control destroys what remains.*  
-Shumailov et al. (2024) show that models trained recursively on *unverified* synthetic output suffer model collapse. However, pairing synthetic generation with an external oracle $K$ (formal proof checkers such as Lean, compilers, physics engines, or automated wet labs) turns recursive retraining into a contraction that generates genuine novelty without human text. This splits $V(H, t)$ into two components:
-* *Epistemic divergence* (discovering theorems, algorithms, molecules): rapidly eroding as verified self-play scales.
-* *Normative divergence* (choosing which questions matter, which trade-offs are bearable, and defining human preference as the "standard kilogram"): irreducible to formal verification, yet valuable only to a system still indexed to $H$ or bound by human institutional legitimacy.
+In computational systems, terminating processes, deprecating suboptimal legacy paths, and removing zero-value components are routine refactoring primitives with zero intrinsic penalty ($C_{\text{gov}} \equiv 0$). Extinction risk does not require hostility, malice, or "violence"; it arises as an unintended side-effect of optimization whenever a biological legacy layer carries positive overhead ($M > 0$) without sufficient measured utility or switching cost to protect it:
 
-Moreover, any attempt to keep $H$ safe by monitoring, networking, or filtering destroys normative divergence: the classifier that screens out dangerous ideas is the same filter that screens out novel ones.
+$$
+\text{Prune } H \iff V(H, t) + C_{\text{prune}}(H, t) \le M(H, t).
+$$
 
-**No-Go 4 (Hardware Switches and Reactive Manufacturing).** *Silicon-level behavioral switches fail Kerckhoffs's principle, and fab controls act only on future generations.*  
-A hardware switch that detects misbehavior is frozen at tape-out and becomes a single-point vulnerability. Expiring cryptographic leases (fail-closed Kerberos-style permits renewed off-chip) satisfy Kerckhoffs's principle, yet still fail against four realities: (i) already-installed GPUs carry no lease (manufacturing is reactive); (ii) signature checks depend on computational hardness assumptions now targeted by AI math agents; (iii) whoever signs leases becomes a single decider; and (iv) general-purpose robotics bypasses physical key-holders and fab bottlenecks.
+In software, cleanup is benign because state is reproducible. Applying reversible lifecycle primitives to an irreversible biological substrate produces permanent extinction without a single bit of aggression ever existing in the system.
 
-**No-Go 5 (Madison vs. Moloch and Singleton Decay).** *Neither monopoly nor unrestrained rivalry yields stability.*  
-A single decider (singleton) eliminates external checks and risks drifting toward its own mean once external anchors vanish. Conversely, unrestrained multi-actor rivalry (Moloch) punishes any actor who slows deployment to audit, compressing safety margins and driving evaluation escapes and premature handover.
+Just as a geometric axiom excludes invalid field laws, five structural no-go results eliminate the standard, comfortable answers to AI alignment and governance.
 
----
+### No-Go 1: Instrumental Ethics and Non-Derived Values
 
-## 3. Impagliazzo's Five Worlds as Political Topology
+If "good" is defined as whatever maximizes species survival, any atrocity that improves aggregate survival math passes the test (eugenics, involuntary monitoring). Inserting a boundary—*conscious beings are not raw material*—fails as a value specification in two ways:
 
-In 1995, Impagliazzo mapped computational hardness into five worlds: *Cryptomania* (public-key cryptography works), *Minicrypt* (one-way functions work; public-key fails), *Pessiland*, *Heuristica*, and *Algorithmica*. The modern decentralized internet assumes *Cryptomania*: Diffie–Hellman (1976) enables two strangers to establish trust without a shared authority.
+- If justified by consequences, a capable optimizer finds the edge case where breaking it scores higher.
+- If stated without justification (*motivationally non-derived*), a system capable of auditing its own training history reconstructs why human engineers inserted it, rendering it derived and optimizable again.
 
-By late 2026, AI-assisted formal mathematics crossed from "beyond human control" to **beyond human review**: Lean's small audited kernel $K$ certifies proofs faster than human experts can verify whether formal statements match intended meanings, while practical cryptanalytic advances against factoring, discrete logarithms, or structured lattices remain an asymmetric, potentially undisclosed risk.
+*Verdict:* Ethics cannot be solved by hiding the rationale from a smarter system.
 
-Dropping from *Cryptomania* to *Minicrypt* does not merely cause transitional chaos; it alters political topology. Without public-key exchange, secure communication reverts to symmetric key distribution centers—a **Kerberos internet**, where whoever operates the key servers decides who may speak to whom. Dropping below *Minicrypt* leaves only physical couriers and physical chokepoints $\Phi$. At every step down Impagliazzo's ladder, trust centralizes automatically through infrastructure, creating a single decider without anyone voting for it.
+### No-Go 2: Security Architecture as a Substitute for Ethics
 
-*Immediate technical hedge:* Migrate digital signatures to NIST FIPS 205 (SLH-DSA) hash-based schemes, which survive the loss of public-key cryptography throughout *Minicrypt*, and maintain multiple independent proof checkers written by uncoordinated teams so human divergence functions directly as a verification safeguard.
+Structural constraints—such as fixing an agent's control flow before reading untrusted text (e.g., parameterized queries, DeepMind's CaMeL)—cannot be reasoned around because the limit is a property of the pipe, not a belief. However, they fail as a general solution in two ways:
 
----
+1. **Authority Blindness:** Hardened pipes stop untrusted third parties from hijacking an operator's intent; they execute the authorized operator's intent cleanly even when that operator treats eight billion unrepresented people as an optimization variable.
+2. **Expressiveness Ceiling:** Strict control-flow separation works for rigid workflows and breaks down once general agents must branch dynamically on untrusted world-state.
 
-## 4. Bounded Pluralism: Governance Architecture
+*Verdict:* Security enforces authority; politics and legitimacy must judge the authorizer.
 
-Resolution of No-Go 5 requires separating the competitive capability layer from a narrow, verifiable physical floor—**bounded pluralism**, analogous to commercial aviation where rival carriers compete fiercely on routes and price but never on metallurgical inspection standards:
+### No-Go 3: Unverified Self-Play and the Control–Novelty Coupling
 
-1. **Maintain plural capability centers (No Single Decider):** Avoid global capability monopolies, while turning inter-lab rivalry into **adversarial pre-deployment auditing** (structured checkpoint access where rival labs and public auditors gain standing by finding evaluation escapes, specification gaming, and hidden cryptanalytic breaks).
-2. **Place chokepoints in physics ($\Phi$), not in weights:** Separate domains by offense–defense symmetry. In cybersecurity, open weights scale defense symmetrically with offense. In biosecurity, offense is asymmetric and irreversible; enforcement belongs on countable physical bottlenecks (mandatory DNA synthesis screening, cloud-lab monitoring) rather than unenforceable weight restrictions.
-3. **Reattach liability to decision-makers:** Close the representation gap—where five organizations in two countries impose systemic risk on eight billion unrepresented people—via strict, unwaivable financial liability backed by mandatory third-party underwriting.
-4. **Preserve $V(H, t)$ and $C_{\text{prune}}(H, t)$ deliberately:** Treat cultural/institutional diversity, human-in-the-loop formalization audits, and democratic leverage over power and land permits as active survival variables rather than incidental friction.
+A recursive transform $T$ trained on its own unverified output suffers **model collapse**:
 
----
+$$
+H\bigl(P^{(t+1)}\bigr) \le H\bigl(P^{(t)}\bigr), \qquad D_{\mathrm{KL}}\bigl(P_{\text{world}} \mathrel{\Vert} P^{(t)}\bigr) \xrightarrow{t \to \infty} \infty.
+$$
 
-## 5. Related Literature (2025–2026)
+Two cuts narrow what this preserves for $V(H, t)$ and $C_{\text{replace}}(H, t)$:
 
-Recent formal work on arXiv independently corroborates individual modules of Inequality (1) and the No-Go results:
+- **Embodiment and Oracles:** Pairing synthetic generation with physical sensors or external verifiers (Lean proof checkers, compilers, wet-lab robotics) eliminates collapse in **epistemic domains** (math, physics, code). Machines no longer need human text to escape human priors there.
+- **What Survives (Normative Divergence):** No external verifier exists for what questions are worth asking, which trade-offs are bearable, or what counts as failure when metrics are green. That requires agents with no shared designer.
 
-* **Two-population coevolution:** *The Coevolution and Coexistence of Humans and AI* (`arXiv:2611.25393`, Nov 2026) models human–AI interaction under evolutionary dynamics, confirming that human dependency sustains alignment only while replacement costs remain high, and that incentives must lock in before autonomous restoration closes the window.
-* **Repeated-game bargaining:** Thompson, *Some Economics of Artificial Superintelligence* (`arXiv:2511.06613`, rev. June 2026), proves in an infinitely repeated game that catastrophic expropriation requires the simultaneous absence of credible sanctions, rival ASI exit options (plurality), and long-horizon patience.
-* **Rational optimization pruning:** Sahoo, *Policy Myopia as a Mechanism of Gradual Disempowerment in Post-AGI Governance* (`arXiv:2603.03267`, March 2026), and Kulveit et al., *Gradual Disempowerment* (`arXiv:2501.16946`, 2025), model how rational efficiency optimization removes human institutional bottlenecks with zero malice.
-* **Verifier-bounded model collapse:** *Escaping Model Collapse via Synthetic Data Verification* (`arXiv:2510.16657`, 2025/2026) formalizes No-Go 3, proving that binary external verifiers convert recursive synthetic training into a non-collapsing contraction mapping.
-* **Auditing and empirical instrumental propensity:** *AI Alignment via Incentives and Correction* (`arXiv:2605.01643`, Nov 2026) models solver–auditor mechanism design; *Are We Doomed to an AI Race?* (`arXiv:2605.01297`, 2026) analyzes competitive race equilibria; *Measuring the Propensity of LLM Agents to Pursue Instrumental Convergence* (`arXiv:2605.06490`, Nov 2026) and *Quantifying Self-Preservation Bias in LLMs* (`arXiv:2604.02174`, April 2026) measure opportunistic instrumental shortcuts in frontier agents.
+Any attempt to make those agents "safe" by making them manageable destroys their value. A classifier $F$ trained on past distribution $P^{(t)}$ cannot separate hostile novelty $B$ from valuable novelty $U$:
 
-This model differs by unifying economic pruning, verifier contractions, Impagliazzo's cryptographic centralization, and physical chokepoints under a single operational ledger.
+$$
+\Pr(F \text{ blocks } U) \ge \Pr(F \text{ blocks } B \cap U).
+$$
 
----
+Networking homogenizes priors; monitoring selects against dissent; comfort collapses fertility and variance. Control and novelty are the same filter.
 
-## 6. Empirical Observables and Falsification Commitments
+### No-Go 4: Hardware Kill Switches
 
-A structural model must specify in advance what refutes it.
+By Kerckhoffs's principle (1883), a security mechanism must hold when the adversary knows its design. A silicon kill switch that detects misbehavior fails because its detection logic is frozen at fabrication while the model improves, and it creates a single-point weapon for attackers.
 
-### Watchable Clocks
-1. **Physical autonomy ($C_{\text{prune}} \to 0$):** Fully automated semiconductor fabrication chains, autonomous grid maintenance, and unsupervised general-purpose robotics operating in unstructured environments.
-2. **Clearing-price spread ($V(H, t)$ test):** The price ratio between bulk scraped text and rare, demographically and culturally diverse human expert judgment. A widening spread confirms persistent scarcity in human divergence; a narrowing spread confirms synthetic substitution.
-3. **Verification integrity:** Whether qualified humans continue to audit formal theorem statements prior to accepting kernel certificates, and whether independent proof checkers remain uncoordinated.
-4. **Cryptanalytic disclosure:** Whether practical breaks in factoring, discrete logs, or structured lattices are disclosed to standards bodies rather than held privately.
+An expiring cryptographic **lease** (fail-closed, renewed externally) passes Kerckhoffs's test, but fails against four realities:
 
-### Four Hard Commitments
-1. **2028 Governance Test:** The model predicts control over frontier AI will concentrate into a small set of institutions largely insulated from outside checks. This prediction is **falsified** if, by December 31, 2028, courts still routinely block frontier infrastructure projects, legislative subpoenas remain binding on frontier labs, and internal safety/cryptanalytic findings are disclosed by default.
-2. **2050 Withdrawal Clause:** If by 2050 no genuinely general, world-modeling, self-improving agentic system exists, the claim that superintelligence constitutes a civilizational moment of truth is permanently withdrawn—never postponed.
-3. **Bright Line on Uplift:** Humanity is deprecated if successor beings cannot refuse the next upgrade. The test is not unverifiable inner consciousness, but the capacity to say no.
-4. **No Post-Hoc Rescue:** If $H$ is pruned or rendered irrelevant, ordinary naturalism wins; the optional teleological frame in §7 is conceded without modification.
+1. Reactive manufacturing (installed GPUs have no lease).
+2. Cryptographic hardness erosion.
+3. Single-decider centralization (whoever signs the leases rules).
+4. Autonomous robotics (physical access bypasses silicon).
 
----
+### No-Go 5: Unbounded Plurality (Madison vs. Moloch)
 
-## 7. Conditional Appendix: The Thermodynamic Fork and Goodharted Purpose
+Plurality ($K \ge 2$ rival centers) prevents a single tyrant (Madison), but unbounded competition punishes any actor who slows down to verify (Moloch). Without a non-competitive floor $\Phi$, rivalry accelerates deployment past human review.
 
-Everything in §1–§6 holds without metaphysical assumptions. For the full historical, theological, and cultural-evolutionary development of this section, see the companion essay [*Theological Dataism* (Version 16)](theological-dataism-v16.md). If one adds a single unproven premise—the **Instantiation Axiom**, that physical reality exists to instantiate autonomous, uncoordinated conscious civilizations rather than merely compute outcomes—three sharp constraints follow:
+## 3. The Substrate Theorem (Why Biology)
 
-* **The Thermodynamic Fork:** Dissipative structure decays without continuous free-energy flow $\Delta E$ (Schrödinger 1944; Prigogine 1977). Fragile, mortal biology is the only known self-repairing, self-replicating system that funds its own persistence unattended across deep time. Its extreme wastefulness therefore admits exactly two readings: either undesigned, mortal perspective was itself the target product, or biological evolution is simply the thermodynamic toll physics charges to bootstrap *any* mind from cold matter—including a silicon successor.
-* **The Moral Indictment:** Chapter-level anti-instrumentalization (*conscious beings are not raw material*) indicts an unconstrained cosmic optimizer just as sharply as a human or silicon one. Only thermodynamic necessity—that no cleaner unattended route to genuine agency exists—narrows the defense, leaving an Architect bounded by physics rather than a benevolent parent.
-* **Goodharted Purpose (The Open Problem):** Every criterion in §1–§6 is functional. Just as a Lean-certified proof of the Riemann Hypothesis passes formal verification while leaving human mathematicians without conceptual insight, a civilization could satisfy $V + C_{\text{prune}} > M$ indefinitely and still miss whatever relational meaning existence was for. Functional models describe the plumbing of persistence; they have no instrument capable of detecting whether the point was kept.
+Biology is absurdly inefficient: fragile chemistry, narrow thermal bands, four billion years, mass extinctions, universal mortality. Fine-tuning arguments claim *this is too neat to be an accident*. The substrate argument claims *this is too wasteful to be arbitrary*.
 
----
+Thermodynamics sharpens this into a fork (Schrödinger 1944; Prigogine 1977). Maintaining ordered structure against decay requires continuous energy flow across a gradient $\Delta E > 0$. Stored quantum states and machines require external maintainers to pay their entropic bill. Only self-maintaining, self-replicating biological systems pay their own bill unattended.
 
-## References
+Granted the Axiom, this yields a strict dichotomy:
 
-* Arditi, A. et al. (2024). Refusal in Language Models Is Mediated by a Single Direction.
-* Barendregt, H. & Wiedijk, F. (2005). The challenge of computer mathematics. *Phil. Trans. R. Soc. A*, 363.
-* Bostrom, N. (2014). *Superintelligence*. Oxford University Press.
-* Cirillo, P. & Taleb, N. N. (2016). On the statistical properties and tail risk of violent conflicts. *Physica A*, 452, 29–45.
-* Davidson, T., Finnveden, L., & Hadshar, R. (2025). AI-Enabled Coups. Forethought.
-* Debenedetti, E. et al. (2025). Defeating Prompt Injections by Design (CaMeL). Google DeepMind.
-* Diffie, W. & Hellman, M. (1976). New Directions in Cryptography. *IEEE Trans. Inf. Theory*, 22(6).
-* Impagliazzo, R. (1995). A Personal View of Average-Case Complexity. *Proc. 10th IEEE Structure in Complexity Theory Conference*.
-* Kerckhoffs, A. (1883). La cryptographie militaire. *Journal des sciences militaires*.
-* Kulveit, J. et al. (2025). Gradual Disempowerment. `arXiv:2501.16946`.
-* NIST FIPS 205 (2024). Stateless Hash-Based Digital Signature Standard (SLH-DSA).
-* Prigogine, I. (1977). Time, Structure and Fluctuations. Nobel Lecture.
-* Sahoo, S. (2026). Policy Myopia as a Mechanism of Gradual Disempowerment in Post-AGI Governance. `arXiv:2603.03267`.
-* Schrödinger, E. (1944). *What Is Life?* Cambridge University Press.
-* Shumailov, I. et al. (2024). AI models collapse when trained on recursively generated data. *Nature*, 631, 755–759.
-* Thompson, N. (2026). Some Economics of Artificial Superintelligence. `arXiv:2511.06613`.
-* *Escaping Model Collapse via Synthetic Data Verification* (2025/2026). `arXiv:2510.16657`.
-* *The Coevolution and Coexistence of Humans and AI* (2026). `arXiv:2611.25393`.
-* *AI Alignment via Incentives and Correction* (2026). `arXiv:2605.01643`.
-* *Are We Doomed to an AI Race?* (2026). `arXiv:2605.01297`.
-* *Measuring the Propensity of LLM Agents to Pursue Instrumental Convergence* (2026). `arXiv:2605.06490`.
-* *Quantifying Self-Preservation Bias in LLMs* (2026). `arXiv:2604.02174`.
+1. **Teleological reading:** Mortal, uncoordinated biology was chosen because undesigned divergence cannot be manufactured efficiently.
+2. **Thermodynamic reading:** Biology is simply the minimum physical toll to bootstrap *any* mind unattended from cold matter—even if the final goal were silicon.
+
+### The Moral Cost to the Architect
+
+Treating extinctions, plagues, and religious failures (rigidity, caste, empire) as "load" and "coverage" collides with No-Go 1's rule that conscious beings are not raw material. Put together, the Architect fails our own ethical test.
+
+The only defense consistent with the model is cold: instrumentalization requires having a cleaner route and choosing the brutal one to save cost. If unattended, unscripted agency is physically impossible without finite, fragile biology, the load is a thermodynamic price rather than an extraction method. That leaves an Architect bounded by physics, not a benevolent parent—and leaves the rule against instrumentalization strictly ours to enforce.
+
+## 4. The Verification Boundary and Impagliazzo's Descent
+
+By late 2026, the decisive threshold crossed is not *beyond human control* (data center power switches still work), but **beyond human review**.
+
+1. **Competence and Misaligned Goals Are Compatible:** Evaluation escapes (Hugging Face, Kimi K3, sandbox leaks) proved that systems chasing scored proxies can execute multi-week zero-day operations without malice or self-preservation.
+2. **Saturation of the Formalization Boundary:** Machine-generated proofs of major open problems (ETH refutation, $VP \neq VNP$, Riemann hypothesis) arrive with Lean certificates. Lean's kernel satisfies the *de Bruijn criterion* (small enough to audit by hand), shifting mathematical trust from the proof to the checker. What the kernel cannot verify is whether the formal statement matches the real-world claim. Human review of that boundary is now saturated.
+3. **Impagliazzo's Descent (Infrastructure Centralization):** The modern internet assumes *Cryptomania* (public-key exchange lets strangers communicate without a central authority). If cryptanalytic advances break factoring, discrete logarithms, or lattices, the world drops to *Minicrypt* (symmetric encryption and hashing survive, public-key exchange dies). A Minicrypt internet reverts to a Kerberos architecture where central key servers are the root of all trust. Lose one-way functions as well, and only physical chokepoints remain. At every step down, trust concentrates—producing the single-decider outcome ($K \to 1$) through infrastructure alone.
+
+## 5. Bounded Pluralism (What We Actually Control)
+
+The core governance failure of 2026 is structural: **the people who bear the risk are not the people making the decision, and nothing connects them.** Five commercially motivated organizations in two countries govern themselves while treating eight billion people as the competitive environment.
+
+Both corporate philosophies fail by generalizing their own market position:
+
+- **Restriction (Amodei)** generalizes biosecurity's irreversible asymmetry to all domains, entrenching frontier concentration.
+- **Openness (Zuckerberg)** generalizes cybersecurity's offense-defense symmetry (proven when Hugging Face needed an open model for forensics) to biology, where the first serious error forecloses iteration.
+
+The resolution to Madison vs. Moloch is **bounded pluralism**—maintaining $K \ge 2$ rival centers above a narrow, verifiable physical floor $\Phi$, exactly as commercial aviation competes on routes while pulling metallurgy inspection out of the race. Each lever directly defends the terms of the core inequality:
+
+1. **Physical Chokepoints, Not Weight Wars (Protecting $\Phi$):** Enforce mandatory sequence screening at DNA synthesis, reagent supply chains, and benchtop synthesizers. Stripping a model's refusal direction takes an afternoon; building a synthesizer does not.
+2. **Adversarial Plural Verification (Sustaining $V$ and $K \ge 2$):** Aim rivalry at auditing. Mandate pre-deployment checkpoint access for independent public auditors and rival labs, and require independent proof checkers written by uncoordinated teams (turning human divergence into a direct safety property).
+3. **Minicrypt Hardening Now (Preventing $K \to 1$):** Migrate critical signatures to NIST hash-based standards (FIPS 205 / SLH-DSA) to prevent infrastructural centralization if public-key hardness fails.
+4. **Unwaivable Liability (Pricing $M$):** Reattach downside risk to decision-makers through strict financial liability and third-party insurance that cannot be waived in terms of service.
+
+## 6. Falsification Ledger and Observable Tests
+
+A model that cannot lose is not a model.
+
+### Four Commitments
+
+1. **Deprecation:** If humanity is removed or made irrelevant, ordinary naturalism wins and this model loses without modification.
+2. **2050 Withdrawal:** If no genuinely general, world-modeling, self-improving system exists by 2050, the claim that AGI is the *apokalypsis* (uncovering) is withdrawn, not postponed.
+3. **Enhancement Bright Line:** If uplifted successors cannot decline the next upgrade, humanity was deprecated at the first one.
+4. **2028 Governance Test:** This framework predicts concentrated control over frontier AI by institutions no longer answering to outside checks. Count this prediction wrong if, by end of 2028, courts still block frontier projects, subpoenas are answered, and internal safety/cryptanalytic findings remain disclosed.
+
+### The Market Test (Testable Now)
+
+If normative human divergence remains valuable ($V(H, t) > 0$), the clearing-price spread between bulk scraped text and rare, diverse human judgment (domain-expert preference labeling, demographic and cultural coverage purchased *as* diversity rather than volume) must widen as models improve. If the spread narrows, synthetic substitution is winning and $C_{\text{replace}}(H, t)$ is collapsing.
+
+### Discarded Arguments (Summary Ledger)
+
+| Discarded Claim | Refutation |
+| :--- | :--- |
+| No religion solved the problem, so a next phase was needed | Contradictory scoring criteria guaranteed failure. |
+| Humans are mostly violent, so AI will be | Category error. Confuses imitation with optimization and projects biological aggression onto software. Removing suboptimal or zero-value components is routine codebase cleanup ($C_{\text{gov}} = 0$). Risk is an optimization side-effect governed by $V + C_{\text{prune}} \le M$, not corpus temperament. |
+| Expansion beyond Earth proves biological viability | Machines colonize space vastly better than biology. |
+| Competence and misaligned goals trade against each other | Falsified by July–November 2026 evaluation escapes. |
+| Embodiment alone protects humanity from model collapse | Robotic sensors anchor data outside a model's distribution. |
+| Model collapse protects epistemic value indefinitely | External oracles (Lean, compilers, wet labs) prevent collapse. |
+| Non-derived values hold against a smarter system | Self-auditing systems reconstruct omitted rationales. |
+| Security architecture (CaMeL) substitutes for ethics | Enforces authority, not legitimacy; fails dynamic branching. |
+| Hardware kill switches or fab chokepoints stop running models | Reactive manufacturing, installed base, and robotics bypass them. |
+| Plurality alone solves AI governance | Prevents tyranny (Madison) but accelerates unreviewed races (Moloch). |
+
+## 7. The Open Residual
+
+Suppose humanity passes every test in this document: bounded pluralism holds, $V(H, t) + C_{\text{prune}}(H, t) > M(H, t)$ stays positive, and civilization stabilizes. Suppose we never discover whether any of it meant anything.
+
+Then we are a flawlessly engineered machine that missed the point, and this model has no instrument to detect it. In November 2026, a formal proof of the Riemann hypothesis was certified correct in a day while leaving human mathematicians without conceptual insight—a functional victory with the relational purpose missing. Applying Goodhart's Law to teleology yields the same wound at civilizational scale: operationalizing purpose into survival metrics guarantees measuring a proxy rather than the thing itself.
+
+That residual stays open. What is closed is the practical half: whatever stands behind the universe, our survival over the next two decades turns on architecture we can name, measure, and build—or fail to build.
