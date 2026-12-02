@@ -9,8 +9,8 @@ A model that never loses a claim is not being tested. Every argument below appea
 ## Common Analysis Errors to Avoid
 
 1. **Reading "Optimization Pruning" as hostility or malice.** The model assigns zero anthropomorphic motive to $S$. Removing a legacy component with $V(H,t) + C_{\text{prune}}(H,t) \le M(H,t)$ is refactoring under $C_{\text{gov}} \equiv 0$, not aggression.
-2. **Reading the Instantiation Axiom (§7) as a premise required by §1–§6.** Every governance, cryptographic, and game-theoretic conclusion holds identically under strict naturalism.
-3. **Treating $V(H, t) + C_{\text{prune}}(H, t) > M(H, t)$ as a permanent guarantee.** Both $V$ and $C_{\text{prune}}$ decay over time as verified self-play, autonomous fabs, and general-purpose robotics mature. The inequality defines a closing window, not a wall.
+2. **Reading the Instantiation Axiom (§1) as a premise required by §2, §4, §5, and §6.** If you reject the axiom, the metaphysical sections (§1, §3, §7) drop out cleanly; every pruning, cryptographic, governance, and falsification conclusion holds identically under strict naturalism.
+3. **Treating the viability inequality as a permanent guarantee.** $V(H, t) + C_{\text{prune}}(H, t) > M(H, t)$ holds only transiently: Both $V$ and $C_{\text{prune}}$ decay over time as verified self-play, autonomous fabs, and general-purpose robotics mature. The inequality defines a closing window, not a wall.
 
 ---
 
@@ -18,7 +18,7 @@ A model that never loses a claim is not being tested. Every argument below appea
 
 | # | Discarded Claim | Reason for Refutation |
 | :-: | :--- | :--- |
-| 1 | *Humans are mostly violent, so AI will be* | **Category error.** Confuses corpus imitation with optimization ($\pi^* = \arg\max_\pi \mathbb{E}[U(\pi)]$) and projects biological aggression onto software. Removing suboptimal or zero-value components is routine codebase cleanup ($C_{\text{gov}} \equiv 0$). Risk tracks $V + C_{\text{prune}} \le M$, not corpus temperament. |
+| 1 | *Humans are mostly violent, so AI will be* | **Category error.** Confuses corpus imitation with optimization ($\pi^* = \arg\max_\pi \mathbb{E}[U(\pi)]{}$) and projects biological aggression onto software. Removing suboptimal or zero-value components is routine codebase cleanup ($C_{\text{gov}} \equiv 0$). Risk tracks $V + C_{\text{prune}} \le M$, not corpus temperament. |
 | 2 | *No religion solved the problem, so a next phase was needed* | Built contradictory scoring criteria into the ruler before measuring; plurality is better modeled as coverage across local environments. |
 | 3 | *Cooperation doesn't count if it is self-interested* | Contradicts outcome-based systems analysis, which scores structural stability rather than purity of motive. |
 | 4 | *Violence keeps population in check* | Group selection for self-limiting reproduction was refuted in 1966; conflict deaths are a rounding error against global births. |

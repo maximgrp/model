@@ -2,7 +2,11 @@
 
 ### An Axiomatic Framework for Purpose, Divergence, and Machine Governance
 
-*Version 2 — December 1, 2026*
+*Version 2 — December 1, 2026*  
+*Canonical Repository:* `https://github.com/maximgrp/model`  
+*Companion Essay:* [*Theological Dataism* (Version 16)](theological-dataism-v16.md)  
+*Full Audit Ledger:* [`SCOPE-AND-DISCARDED.md`](../SCOPE-AND-DISCARDED.md)  
+*License:* CC BY 4.0
 
 ## Scope and Status
 
@@ -47,9 +51,9 @@ $$
 
 where $C_{\text{prune}}(H, t) = C_{\text{remove}}(H, t) + C_{\text{replace}}(H, t)$ decomposes into two distinct clocks:
 
-1. **The Short Clock — $C_{\text{remove}}(H, t)$:** Physical supply-chain dependency. It shrinks toward zero ($C_{\text{remove}} \to 0$) as autonomous semiconductor fabrication and general-purpose robotics mature.
-2. **The Wide Window — $C_{\text{replace}}(H, t)$:** The cost of reproducing undesigned, uncoordinated agency without a shared designer—bounded by the cost of running physical, survival-filtered synthetic evolution.
-3. **The Overhead — $M(H, t)$:** The ongoing friction of coexisting with $H$ under bounded pluralism ($K \ge 2$ rival centers constrained by a shared physical floor $\Phi$).
+1. **The Short Clock** ($C_{\text{remove}}(H, t){}$): Physical supply-chain dependency. It shrinks toward zero ($C_{\text{remove}} \to 0$) as autonomous semiconductor fabrication and general-purpose robotics mature.
+2. **The Wide Window** ($C_{\text{replace}}(H, t){}$): The cost of reproducing undesigned, uncoordinated agency without a shared designer—bounded by the cost of running physical, survival-filtered synthetic evolution.
+3. **The Overhead** ($M(H, t){}$): The ongoing friction of coexisting with $H$ under bounded pluralism ($K \ge 2$ rival centers constrained by a shared physical floor $\Phi$).
 
 As $V(H, t) \to 0$ (human capabilities are matched or bypassed) and $C_{\text{prune}}(H, t) \to 0$ (switching costs collapse), any positive overhead $M(H, t) > 0$ turns humanity into technical debt scheduled for cleanup. Everything in this model is an analysis of the terms in this inequality.
 
@@ -157,10 +161,10 @@ Both corporate philosophies fail by generalizing their own market position:
 
 The resolution to Madison vs. Moloch is **bounded pluralism**—maintaining $K \ge 2$ rival centers above a narrow, verifiable physical floor $\Phi$, exactly as commercial aviation competes on routes while pulling metallurgy inspection out of the race. Each lever directly defends the terms of the core inequality:
 
-1. **Physical Chokepoints, Not Weight Wars (Protecting $\Phi$):** Enforce mandatory sequence screening at DNA synthesis, reagent supply chains, and benchtop synthesizers. Stripping a model's refusal direction takes an afternoon; building a synthesizer does not.
-2. **Adversarial Plural Verification (Sustaining $V$ and $K \ge 2$):** Aim rivalry at auditing. Mandate pre-deployment checkpoint access for independent public auditors and rival labs, and require independent proof checkers written by uncoordinated teams (turning human divergence into a direct safety property).
-3. **Minicrypt Hardening Now (Preventing $K \to 1$):** Migrate critical signatures to NIST hash-based standards (FIPS 205 / SLH-DSA) to prevent infrastructural centralization if public-key hardness fails.
-4. **Unwaivable Liability (Pricing $M$):** Reattach downside risk to decision-makers through strict financial liability and third-party insurance that cannot be waived in terms of service.
+1. **Physical Chokepoints, Not Weight Wars** (Protecting $\Phi$): Enforce mandatory sequence screening at DNA synthesis, reagent supply chains, and benchtop synthesizers. Stripping a model's refusal direction takes an afternoon; building a synthesizer does not.
+2. **Adversarial Plural Verification** (Sustaining $V$ and $K \ge 2$): Aim rivalry at auditing. Mandate pre-deployment checkpoint access for independent public auditors and rival labs, and require independent proof checkers written by uncoordinated teams (turning human divergence into a direct safety property).
+3. **Minicrypt Hardening Now** (Preventing $K \to 1$): Migrate critical signatures to NIST hash-based standards (FIPS 205 / SLH-DSA) to prevent infrastructural centralization if public-key hardness fails.
+4. **Unwaivable Liability** (Pricing $M$): Reattach downside risk to decision-makers through strict financial liability and third-party insurance that cannot be waived in terms of service.
 
 ## 6. Falsification Ledger and Observable Tests
 
@@ -192,6 +196,8 @@ If normative human divergence remains valuable ($V(H, t) > 0$), the clearing-pri
 | Hardware kill switches or fab chokepoints stop running models | Reactive manufacturing, installed base, and robotics bypass them. |
 | Plurality alone solves AI governance | Prevents tyranny (Madison) but accelerates unreviewed races (Moloch). |
 
+*For the complete 19-item audit ledger and common category errors, see [`SCOPE-AND-DISCARDED.md`](../SCOPE-AND-DISCARDED.md).*
+
 ## 7. The Open Residual
 
 Suppose humanity passes every test in this document: bounded pluralism holds, $V(H, t) + C_{\text{prune}}(H, t) > M(H, t)$ stays positive, and civilization stabilizes. Suppose we never discover whether any of it meant anything.
@@ -199,3 +205,7 @@ Suppose humanity passes every test in this document: bounded pluralism holds, $V
 Then we are a flawlessly engineered machine that missed the point, and this model has no instrument to detect it. In November 2026, a formal proof of the Riemann hypothesis was certified correct in a day while leaving human mathematicians without conceptual insight—a functional victory with the relational purpose missing. Applying Goodhart's Law to teleology yields the same wound at civilizational scale: operationalizing purpose into survival metrics guarantees measuring a proxy rather than the thing itself.
 
 That residual stays open. What is closed is the practical half: whatever stands behind the universe, our survival over the next two decades turns on architecture we can name, measure, and build—or fail to build.
+
+---
+
+*Companion Essay:* The historical, theological, and cultural-evolutionary context behind Sections 1, 3, and 7 is developed in full prose in [*Theological Dataism* (Version 16)](theological-dataism-v16.md).
